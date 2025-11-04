@@ -1,0 +1,8 @@
+email_address,first_name,last_name,course_id,grade,marks
+student1@sjsu.edu,Danish,Waseem,DATA200,A,95.5
+student1@sjsu.edu,Danish,Waseem,DATA202,B+,88.0
+student2@sjsu.edu,Kavan,Kumar,DATA200,A-,92.0
+student3@sjsu.edu,Rohil,S,DATA226,B,85.5
+student_demo@sjsu.edu,Danish,Waseem,DATA200,A,95.0
+student_demo@sjsu.edu,Danish,Waseem,DATA202,B+,88.0
+student2_demo@sjsu.edu,Abhishek,Kolari,DATA200,B,85.0

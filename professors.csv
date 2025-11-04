@@ -1,0 +1,4 @@
+professor_id,name,rank,course_ids
+prof1@sjsu.edu,Professor Paramdeep Saini,Senior Professor,DATA200
+prof2@sjsu.edu,Eduardo Chan,Associate Professor,DATA202
+prof3@sjsu.edu,Professor Keeyong Han,Associate Professor,DATA226
